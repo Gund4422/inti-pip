@@ -1,4 +1,4 @@
-# IntiPip ????
+# IntiPip
 
 IntiPip is a Python wrapper for pip that adds a chaotic twist. You can use all standard pip commands, or install random packages just for fun.
 
@@ -34,3 +34,4 @@ python -m intipip --random 3
 # Search for packages starting with 'flask'
 python -m intipip search flask
 ```
+
